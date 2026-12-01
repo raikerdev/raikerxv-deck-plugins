@@ -4,6 +4,11 @@
       "version": "0.2.1",
       "url": "https://github.com/raikerdev/raikerxv-deck-plugins/releases/download/dev.streamerapps.deck.obs-v0.2.1/dev.streamerapps.deck.obs-0.2.1.zip",
       "sha256": "a551ab962cd52878b4c0aa6f179f65dbd52289fa348461b964b045270b94fe02"
+    },
+    "dev.streamerapps.deck.wavelink": {
+      "version": "0.2.1",
+      "url": "https://github.com/raikerdev/raikerxv-deck-plugins/releases/download/dev.streamerapps.deck.wavelink-v0.2.1/dev.streamerapps.deck.wavelink-0.2.1.zip",
+      "sha256": "11eedbbb7264609429b08c62b9024eadbc17c0e3b1131a0389f00fcb742def5f"
     }
   }
 }
