@@ -1,9 +1,9 @@
 {
   "plugins": {
     "dev.streamerapps.deck.obs": {
-      "version": "0.3.0",
-      "url": "https://github.com/raikerdev/raikerxv-deck-plugins/releases/download/dev.streamerapps.deck.obs-v0.3.0/dev.streamerapps.deck.obs-0.3.0.zip",
-      "sha256": "52a4a148244edba015b5c1fd9065ed96757985a3cfec021aee85d13611d15d7b"
+      "version": "0.3.1",
+      "url": "https://github.com/raikerdev/raikerxv-deck-plugins/releases/download/dev.streamerapps.deck.obs-v0.3.1/dev.streamerapps.deck.obs-0.3.1.zip",
+      "sha256": "bf2eb7487f8a16e7e5d96491f08e31bbf8ac30f567c8904fde4b66a941c480cc"
     },
     "dev.streamerapps.deck.streamtools": {
       "version": "0.2.2",
