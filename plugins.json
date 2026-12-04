@@ -11,9 +11,9 @@
       "sha256": "dc2654622d8afb324c4c67397807c0db2e001bba0f687dd06a0f458f9f5ccf52"
     },
     "dev.streamerapps.deck.toolbox": {
-      "version": "0.3.2",
-      "url": "https://github.com/raikerdev/raikerxv-deck-plugins/releases/download/dev.streamerapps.deck.toolbox-v0.3.2/dev.streamerapps.deck.toolbox-0.3.2.zip",
-      "sha256": "632d09ac65f952080f0bdb84ca6998c79dc06c910410152aba477fdc932bfd7c"
+      "version": "0.3.3",
+      "url": "https://github.com/raikerdev/raikerxv-deck-plugins/releases/download/dev.streamerapps.deck.toolbox-v0.3.3/dev.streamerapps.deck.toolbox-0.3.3.zip",
+      "sha256": "3677c21a567d9eb7f16136bef7c6b3cef9c5c2498791ecc37a7deaa638414a24"
     },
     "dev.streamerapps.deck.wavelink": {
       "version": "0.2.4",
